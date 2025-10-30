@@ -1,0 +1,18 @@
+# Environment files
+.env
+*.env
+
+# Gradle build files
+.gradle/
+build/
+gradle/
+gradlew
+gradlew.bat
+
+# Temp directories
+*_temp/
+backend_temp/
+
+# IDE files
+.idea/
+*.iml
